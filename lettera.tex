@@ -1,0 +1,122 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Long Lined Cover Letter
+% LaTeX Template
+% Version 2.0 (September 17, 2021)
+%
+% This template originates from:
+% https://www.LaTeXTemplates.com
+%
+% Authors: Fanchao Chen
+% (chenfc@fudan.edu.cn)
+%
+% License:
+% CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%----------------------------------------------------------------------------------------
+%	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
+%----------------------------------------------------------------------------------------
+
+\documentclass{article}
+
+\usepackage{charter} % Use the Charter font
+
+\usepackage[
+	a4paper, % Paper size
+	top=1in, % Top margin
+	bottom=1in, % Bottom margin
+	left=1in, % Left margin
+	right=1in, % Right margin
+	%showframe % Uncomment to show frames around the margins for debugging purposes
+]{geometry}
+
+\setlength{\parindent}{0pt} % Paragraph indentation
+\setlength{\parskip}{1em} % Vertical space between paragraphs
+
+\usepackage{graphicx} % Required for including images
+
+\usepackage{fancyhdr} % Required for customizing headers and footers
+
+\fancypagestyle{firstpage}{%
+	\fancyhf{} % Clear default headers/footers
+	\renewcommand{\headrulewidth}{0pt} % No header rule
+	\renewcommand{\footrulewidth}{1pt} % Footer rule thickness
+}
+
+\fancypagestyle{subsequentpages}{%
+	\fancyhf{} % Clear default headers/footers
+	\renewcommand{\headrulewidth}{1pt} % Header rule thickness
+	\renewcommand{\footrulewidth}{1pt} % Footer rule thickness
+}
+
+\AtBeginDocument{\thispagestyle{firstpage}} % Use the first page headers/footers style on the first page
+\pagestyle{subsequentpages} % Use the subsequent pages headers/footers style on subsequent pages
+
+%----------------------------------------------------------------------------------------
+
+\begin{document}
+
+%----------------------------------------------------------------------------------------
+%	FIRST PAGE HEADER
+%----------------------------------------------------------------------------------------
+
+%\includegraphics[width=0.4\textwidth]{fudan.png} % Logo
+
+\vspace{-1em} % Pull the rule closer to the logo
+
+\rule{\linewidth}{1pt} % Horizontal rule
+
+\bigskip\bigskip % Vertical whitespace
+
+%----------------------------------------------------------------------------------------
+%	YOUR NAME AND CONTACT INFORMATION
+%----------------------------------------------------------------------------------------
+
+\hfill
+\begin{tabular}{l @{}}
+	\today \bigskip\\ % Date
+	\textbf{Matteo Crinò} \\
+	Piazza della Radio, 43 \\ % Address
+	00146 - Roma \\
+	Phone: (+39) 340 548-9835 \\
+	Email: matteo.crino@etik.com
+\end{tabular}
+
+\bigskip % Vertical whitespace
+
+%----------------------------------------------------------------------------------------
+%	ADDRESSEE AND GREETING
+%----------------------------------------------------------------------------------------
+
+\begin{tabular}{@{} l}
+	\textbf{Fondazione Giacomo Brodolini ETS} \\
+	Via Goito, 39 \\
+	00185 - Roma \\
+\end{tabular}
+
+\bigskip % Vertical whitespace
+
+Dear Hiring Committee,
+
+\bigskip % Vertical whitespace
+
+%----------------------------------------------------------------------------------------
+%	LETTER CONTENT
+%----------------------------------------------------------------------------------------
+
+I am writing to express my interest in the position of Project Officer within the Labour Market and Skills Research Unit at Fondazione Giacomo Brodolini, as advertised on your website. With a professional background in project management at the Italian Red Cross Headquarters, I have coordinated complex initiatives at national level and developed solid expertise in research-driven projects, capacity building and multi-stakeholder cooperation.
+
+I am particularly motivated by FGB’s mission of advancing labour market research, skills development, and social policy innovation across Europe. In my current role I have overseen multi-year projects on youth education, health promotion and civic engagement, managing the full project cycle from proposal writing and budgeting to reporting and evaluation. This experience has strengthened my ability to translate research findings into practical programming and to coordinate diverse partners, including institutions, schools and civil society organisations. Additionally, my role as voluntary guardian of unaccompanied minors has deepened my commitment to social inclusion and human rights, which I believe aligns closely with FGB’s values. My academic background in economic development, international cooperation and conflict management, complemented by a postgraduate degree in juvenile justice mediation, further supports my analytical and problem-solving skills.
+
+I would be delighted to contribute these experiences to FGB’s European projects and to further develop my expertise in EU labour market and skills policies. I am available for an interview at your convenience, either in person in Brussels or remotely, and can be reached at +39 340 5489835. Thank you very much for considering my application.
+
+\bigskip % Vertical whitespace
+
+Best regards,
+
+\vspace{50pt} % Vertical whitespace
+
+Matteo Crinò
+
+\end{document}
